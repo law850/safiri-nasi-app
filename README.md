@@ -2,7 +2,7 @@
 
 **Safiri Nasi** is a modern, full-stack logistics and travel application built with Flutter and Firebase. It is designed to streamline the process of booking passenger trips, sending parcels, and managing a fleet of vehicles. It features a fully automated driver assignment system and a smart AI assistant powered by Google Gemini.
 
-*Developed by Lawrence & Simiyu's Tech.*
+*Developed by Lawrence & Simiyu's Tech Developers.*
 
 🔗 **Live Web App:** [https://travel-parcel-app.web.app](https://travel-parcel-app.web.app)
 
@@ -86,16 +86,18 @@ If you want to clone this repository and run it on your own machine:
    git clone https://github.com/law850/safiri-nasi-app.git
 
 2. **Navigate into the project:**
-   *   `cd safiri-nasi-app`
+
+    *   `cd safiri-nasi-app`
 
 3. **Install dependencies**
+
     *   `flutter pub get`
   
-4. **Connect to your own Firebase project**
+5. **Connect to your own Firebase project**
      (Since the original firebase_options.dart was removed for security, you must generate your own).
     *   `flutterfire configure`
   
-5. **Run the app:**
+6. **Run the app:**
    *   `flutter run -d chrome`
   
 
@@ -105,4 +107,6 @@ If you want to clone this repository and run it on your own machine:
 *   **Firestore Security Rules ensure that users can only read/write their own data, while Admins have full access.**.
 
 
-**Built with ❤️ by Lawrence & Simiyu's Tech Developers.**
+
+
+ ## **Built with ❤️ by Lawrence & Simiyu's Tech Developers.**
